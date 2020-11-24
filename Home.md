@@ -5,4 +5,4 @@ Build with
 ```
 mvn clean compile assembly:single package
 ```
-If stupid shenanigans appear to be occuring, try right-click on pom.xml > Maven > Reload Project
+If stupid shenanigans appear to be occurring, try right-click on pom.xml > Maven > Reload Project
